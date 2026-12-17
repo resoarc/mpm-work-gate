@@ -1,0 +1,2 @@
+﻿# MPM work gate preview
+Existing cooperative SQLite work admission module from ResoArc research coordination. Dependency gating, owner assignment, exclusive capability claims, idempotent retries, release and dependency-cycle audit. Includes synthetic coordination plan, not the real MPM database. Python 3.10+; python -m unittest -v; python work_gate.py audit. Cooperative gate only, not an OS lock, security boundary or automatic stale-claim recovery. No open-source license assigned yet.

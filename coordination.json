@@ -1,0 +1,1 @@
+﻿{"capabilities":{"example.core":{"owner":"core","depends":[],"state":"accepted"},"example.report":{"owner":"report","depends":["example.core"],"state":"planned"}}}
